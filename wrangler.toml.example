@@ -1,0 +1,12 @@
+# Salin file ini menjadi wrangler.toml jika ingin deploy/uji via Wrangler CLI.
+# Untuk deploy via GitHub -> Cloudflare Pages Dashboard, biarkan tanpa wrangler.toml
+# agar binding D1 (DB) dan variabel SETUP_CODE bisa diatur langsung dari Dashboard Cloudflare.
+
+name = "silsilah-mbah-khamid"
+compatibility_date = "2025-05-01"
+pages_build_output_dir = "silsilah-online-cloudflare"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "silsilah-db"
+database_id = "GANTI-DENGAN-DATABASE-ID-D1-ANDA"

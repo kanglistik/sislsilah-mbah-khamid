@@ -1,0 +1,6 @@
+.dev.vars
+.wrangler/
+node_modules/
+*.log
+*.zip
+wrangler.toml
